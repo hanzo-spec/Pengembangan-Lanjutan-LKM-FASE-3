@@ -1,0 +1,12 @@
+DB_NAME=portofolio_react
+DB_NAME=root
+DB_PASSWORD=
+DB_HOST=127.0.0.1
+DB_DIALECT=mysql
+
+node_modules/
+**/node_modules/
+dist/
+.env
+**/.env
+**/.git-fase2-backup/
